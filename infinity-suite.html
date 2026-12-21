@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Infinity Suite - Accessible media, AI, and utilities for Windows PC and Android.">
+  <title>Infinity Suite - Deepak Tamang Productions</title>
+  <style>
+    :root { --bg:#0b0f19; --surface:#131a2a; --surface-alt:#1a2338; --text:#f3f6fc; --muted:#b6c2d9; --accent:#4f9cf9; --accent-hover:#74b2ff; --border:#2a3754; --focus:#ffd166; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .skip-link { position:absolute; left:-9999px; top:0; background:var(--focus); color:#000; padding:0.75rem 1rem; font-weight:700; z-index:1000; }
+    .skip-link:focus { left:0.5rem; top:0.5rem; }
+    a:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+    .container { width:min(100% - 2rem, 960px); margin:0 auto; }
+    header { background:var(--surface); border-bottom:1px solid var(--border); padding:1rem 0; }
+    .nav-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; }
+    .brand { font-size:1.3rem; font-weight:700; color:var(--text); text-decoration:none; }
+    nav ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:1.2rem; }
+    nav a { color:var(--muted); text-decoration:none; font-weight:500; }
+    nav a:hover { color:var(--text); text-decoration:underline; }
+    main { padding:3rem 0; }
+    h1 { font-size:2.2rem; margin:0 0 0.75rem; }
+    h2 { font-size:1.5rem; margin:2.2rem 0 0.9rem; }
+    .lead { max-width:65ch; color:var(--muted); font-size:1.08rem; margin:0 0 1.5rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.25rem; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:1.4rem; }
+    .card h3 { margin:0 0 0.5rem; font-size:1.2rem; }
+    .card p, .card li { color:var(--muted); }
+    .card ul { margin:0.5rem 0 0; padding-left:1.2rem; }
+    .btn { display:inline-block; padding:0.75rem 1.2rem; border-radius:8px; font-weight:600; text-decoration:none; border:2px solid transparent; }
+    .btn-primary { background:var(--accent); color:#07101f; }
+    .btn-primary:hover { background:var(--accent-hover); }
+    .btn-secondary { background:var(--surface-alt); color:var(--text); border-color:var(--border); }
+    .btn-secondary:hover { border-color:var(--accent); }
+    .meta { font-size:0.95rem; color:var(--muted); }
+    footer { border-top:1px solid var(--border); padding:2rem 0; color:var(--muted); font-size:0.95rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">Deepak Tamang Productions</a>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="software.html">Software</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Infinity Suite</h1>
+    <p class="lead">
+      A fast, screen-reader-first suite combining media playback, Infinity AI voice chat,
+      and everyday utility tools for Windows PC and Android.
+    </p>
+
+    <h2>Downloads</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Windows PC Edition</h3>
+        <p id="pc-version-text">Version 2.1.1 (Build 240)</p>
+        <p>Full keyboard navigation with NVDA and JAWS support.</p>
+        <p class="meta">Extract the zip file and run Infinity Suite.exe.</p>
+        <p>
+          <a id="pc-download-link" class="btn btn-primary" href="https://github.com/DeepakTamang206/infinity-player-releases/releases/download/v2.1.1/Infinity_Suite_Full_v2.1.1.zip">
+            Download for Windows PC
+          </a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Android Edition</h3>
+        <p id="android-version-text">Version 0.46 (Build 82)</p>
+        <p>Native Android app with TalkBack support and built-in updates.</p>
+        <p class="meta">Requires Android 12 or newer.</p>
+        <p>
+          <a id="android-download-link" class="btn btn-secondary" href="https://github.com/DeepakTamang206/infinity-player-releases/releases/download/android-v0.46/Infinity_Suite_Android_0_46.apk">
+            Download for Android
+          </a>
+        </p>
+      </article>
+    </div>
+
+    <h2>Features</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Media and Entertainment</h3>
+        <ul>
+          <li>YouTube search, playlists, and channels</li>
+          <li>Local media player with remembered position</li>
+          <li>Podcasts, radio, live TV, audiobooks, and AudioVault</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Infinity AI</h3>
+        <ul>
+          <li>Chat and Live Search (Ask Anything)</li>
+          <li>Live Voice Mode with natural voices</li>
+          <li>Virtual Companion and Story modes</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Everyday Utilities</h3>
+        <ul>
+          <li>Manual and AI Currency Converter</li>
+          <li>Simple and accurate Weather Forecast</li>
+          <li>Document, PDF, OCR, and Barcode tools</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Deepak Tamang Productions. Accessible Software and Games.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var manifestUrl = "https://raw.githubusercontent.com/DeepakTamang206/infinity-player-releases/main/version.json?nocache=" + Date.now();
+      fetch(manifestUrl, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (!data) return;
+          if (data.version && data.download_url) {
+            document.getElementById("pc-version-text").textContent =
+              "Version " + data.version + (data.build ? " (Build " + data.build + ")" : "");
+            document.getElementById("pc-download-link").href = data.full_download_url || data.download_url;
+          }
+          if (data.android && data.android.version && data.android.download_url) {
+            var a = data.android;
+            document.getElementById("android-version-text").textContent =
+              "Version " + a.version + (a.build ? " (Build " + a.build + ")" : "");
+            document.getElementById("android-download-link").href = a.download_url;
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
